@@ -1,0 +1,99 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #055ee3;
+    margin: 0;
+    padding: 0;
+
+}
+header {
+    text-align: center;
+    background-color: #ffffff;
+    color: rgb(4, 167, 255);
+    padding: 20px 0;
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+form h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+form {
+    width: 350px;
+    margin: 50px auto;
+    padding: 25px;
+    opacity: 50px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background-color: #f9f9f9;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    font-family: Arial, sans-serif;
+}
+form label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.input-container {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+/* Inputs */
+form input[type="text"],
+form input[type="password"],
+form select {
+    width: 100%;
+    padding: 14px 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    background: #f9f9f9;
+}
+
+
+form label {
+    position: absolute;
+    top: 50%;
+    left: 12px;
+    transform: translateY(-50%);
+    background: #ffffff;
+    padding: 0 5px;
+    color: #999;
+    font-size: 16px;
+    pointer-events: none;
+    transition: 0.3s ease all;
+}
+
+form input:focus + label,
+form input:not(:placeholder-shown) + label,
+form select:focus + label,
+form select:not([value=""]) + label {
+    top: -8px;
+    left: 10px;
+    font-size: 12px;
+    color: #007BFF;
+}
+
+
+form button[type="submit"] {
+    width: 100%;
+    padding: 14px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease all;
+}
+
+form button[type="submit"]:hover {
+    background-color: #0056b3;
+}
