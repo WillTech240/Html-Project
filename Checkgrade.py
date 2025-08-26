@@ -79,7 +79,8 @@ def calculate_grade():
         total_cgpa = total_points / total_credits
         classification = classify_cgpa(total_cgpa)
         
-        #Printing results
+        #Printing 
+        print("\n")
         print(f"Student: {student_name}")
         print(f"Semester: {semester}")
         print("-" * 55)

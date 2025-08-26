@@ -76,7 +76,7 @@ def calculate_grade():
         classification = classify_cgpa(total_cgpa)
         
         # printing table
-        print(f"\n   {userName} Result ")
+        print(f"\n  Student Result ")
         print(f"{'Course':<8}{'Score':<8}{'Credit':<10}{'Grade':<8}{'Grade Point':<12}")
         print("-" * 46)
         for record in course_records:
